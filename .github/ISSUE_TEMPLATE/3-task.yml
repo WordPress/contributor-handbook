@@ -20,7 +20,7 @@ body:
     id: notes
     attributes:
       label: Context
-      placeholder: Links to relavant guides, why it matters, constraints, and acceptance criteria
+      placeholder: Links to relevant guides, why it matters, constraints, and acceptance criteria
 
   - type: dropdown
     id: skills_needed

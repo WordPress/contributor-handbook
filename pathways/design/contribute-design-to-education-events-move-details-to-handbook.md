@@ -2,8 +2,8 @@
 
 **Type:** Project (Bounded work, may take multiple weeks)
 
-Help create design assets for WordPress Education Programs like WordPress Credits, and WordPress Campus Connect (WPCC) events.  
-This pathway enables contributors outside the organizing team, (such as design students and new design contributors) to work on real event design requests, learn about the WordPress Education programs, and make their first meaningful contributions to the project.
+Help create design assets for WordPress Education Programs like WordPress Credits and WordPress Campus Connect (WPCC) events.  
+This pathway enables contributors outside the organizing team (such as design students and new design contributors) to work on real event design requests, learn about the WordPress Education programs, and make their first meaningful contributions to the project.
 
 ## **Setup**
 
@@ -11,7 +11,7 @@ This pathway enables contributors outside the organizing team, (such as design s
   * [Figma](https://www.figma.com/) allows you to design in real time, and in one place. Free account is fine.   
 * **Connect:** Join and say hello:   
   * [\#campusconnect](https://wordpress.slack.com/archives/C08QK4V94AF%20%20%20) Slack   
-  * [\#wp-credits](https://wordpress.slack.com/archives/C0959D2M3T8%20) Slack   
+  * [\#wpcredits](https://wordpress.slack.com/archives/C0959D2M3T8) Slack   
 * **Skills & References:**   
   * Visit the [Figma Help Center](https://help.figma.com/) for tutorials on getting started and more 
 
@@ -50,17 +50,17 @@ If the issue is already **In Progress**, leave a comment and wait for acknowledg
 
 **How to ship it:**
 
-* On [WordPress Github Project: WordPress Education Programs](https://github.com/orgs/WordPress/projects/277/views/1), submit directly on the comment section of the design request.  
+* On [WordPress GitHub Project: WordPress Education Programs](https://github.com/orgs/WordPress/projects/277/views/1), submit directly on the comment section of the design request.  
 * Attach files or include Figma/design links in your comment.   
 * No need to change labels. Keep the existing **Design** label.  
-* Share your completed work for visibility. Post on the relevant Slack channel [\#campusconnect](https://wordpress.slack.com/archives/C08QK4V94AF)  (for WordPress Campus Connect requests) or [\#wpcredits](https://wordpress.slack.com/archives/C0959D2M3T8) for (WordPress Credits requests) to help organizers and other contributors see progress.  
+* Share your completed work for visibility. Post on the relevant Slack channel [\#campusconnect](https://wordpress.slack.com/archives/C08QK4V94AF)  (for WordPress Campus Connect requests) or [\#wpcredits](https://wordpress.slack.com/archives/C0959D2M3T8) (for WordPress Credits requests) to help organizers and other contributors see progress.  
   **Example:**  
   *“Design for \[Event Name\] is complete 🎉 Issue link: \[link\]”*
 
-**Followup:**
+**Follow-up:**
 
 * Where to check for feedback:  
-  * From the Github issue notifications, or comment from the design requester.   
+  * From the GitHub issue notifications, or comment from the design requester.   
   * On [\#campusconnect](https://wordpress.slack.com/archives/C08QK4V94AF) or  [\#wpcredits](https://wordpress.slack.com/archives/C0959D2M3T8) Slack channel, or the specific WPCC event Slack channel (if you were added to one)  
 * Typical next step after feedback:  
   * Make requested revisions  
