@@ -10,7 +10,7 @@ This repository manages the Pathways project in the [WordPress Contributor Handb
 
 ### A note on scope
 
-Pathway guides are maps, not manuals. They're meant to give contributors enough detail to find what they need and get started, but they don't rewrite or supercede existing handbook pages. When in doubt, link out.
+Pathway guides are maps, not manuals. They're meant to give contributors enough detail to find what they need and get started, but they don't rewrite or supersede existing handbook pages. When in doubt, link out.
 
 ## Questions?
 - Need help? Reach out in [#core-program](https://wordpress.slack.com/channels/core-program) on WordPress Slack and mention make.wordpress.org/handbook/

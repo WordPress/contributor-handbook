@@ -8,7 +8,7 @@ WordPress Playground lets anyone run WordPress instantly in the browser with no 
 
 ## Steps
 
-1. **Set up local development.** [Clone the playground repository](https://wordpress.github.io/wordpress-playground/contributing/code#contribute-pull-requests) and follow the instructions in its README.
+1. **Set up local development.** [Clone the Playground repository](https://wordpress.github.io/wordpress-playground/contributing/code#contribute-pull-requests) and follow the instructions in its README.
 
 2. **Learn the codebase.** Review the [architecture](https://wordpress.github.io/wordpress-playground/developers/architecture) and [coding principles](https://wordpress.github.io/wordpress-playground/contributing/coding-standards) to understand how the project is structured.
 

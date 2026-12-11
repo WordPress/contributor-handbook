@@ -83,7 +83,7 @@ If you're a Credits student or contributing from a WordCamp, mention that too. N
 
 ## Found a bug?
 
-If you find a bug while working through pathway guide, check the team handbook for their bug reporting process. If there isn't one, post in the team's Slack with what happened and how to reproduce it. 
+If you find a bug while working through a pathway guide, check the team handbook for their bug reporting process. If there isn't one, post in the team's Slack with what happened and how to reproduce it. 
 
 If the bug blocks your pathway, also [let us know here](https://github.com/WordPress/contributor-handbook/issues) so we can fix the guide. Link to any related issues or Slack messages.
 
@@ -95,4 +95,4 @@ If you're stuck on a pathway:
 2. Search the web or ask an AI assistant — you may find the answer quickly
 3. Search the relevant Slack channel, since someone may have asked the same question before
 4. Ask in the channel with context about what you tried and where you're stuck
-5. If the pathway itself isn't clear, [file an issue](https://github.com/WordPress/contributor-handbook/issues/new/choose) with construtive feedback
+5. If the pathway itself isn't clear, [file an issue](https://github.com/WordPress/contributor-handbook/issues/new/choose) with constructive feedback

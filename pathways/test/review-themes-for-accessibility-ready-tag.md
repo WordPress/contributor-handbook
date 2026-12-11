@@ -10,7 +10,7 @@ Review a WordPress theme against the accessibility-ready requirements and report
 
 1. **Find a theme to review.** New themes that requested the tag are in the [Themes Trac accessibility-ready queue](https://themes.trac.wordpress.org/query?status=!closed&status=!approved&keywords=~accessibility-ready&report=9&order=priority). Published themes awaiting review are listed in the [review tracking spreadsheet](https://docs.google.com/spreadsheets/d/1AGJ4R13Y3VfnhT_qkvRyGd6DwpzZaGC0KZwqwD472fc/edit).
 
-2. **Claim it.** For a new theme, comment on its Trac ticket that you're reviewing it for accessibility. For a published theme, ask in [#accessibility](https://wordpress.slack.com/archives/accessibility) and the team will assign you one. This stops two people testing the same theme.
+2. **Claim it.** For a new theme, comment on its Trac ticket that you're reviewing it for accessibility. For a published theme, ask in [#accessibility](https://wordpress.slack.com/archives/accessibility) and the team will assign you one. This stops two people from testing the same theme.
 
 3. **Set up a test site.** Launch the [accessibility-ready InstaWP template site](https://app.instawp.io/launch?s=wp-accessibility-ready-test-sites&d=v2), then install, activate, and configure the theme with the demo content. Playground does not work for these reviews. Full instructions are in [Getting set up to test](https://wpaccessibility.org/docs/accessibility-ready/testing-themes/).
 
