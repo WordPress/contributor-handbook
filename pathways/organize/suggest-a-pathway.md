@@ -13,7 +13,13 @@ Help grow the pathways index by suggesting a new contribution pathway. You can p
 
 3. **Gather relevant context.** Collect any relevant links — handbook pages, team channels, documentation, or examples that support your idea.
 
-4. **File a New Pathway issue.** Go to [File a New Pathway issue](https://github.com/WordPress/contributor-handbook/issues/new?template=2-new-pathway.yml), include the links and context you gathered, and submit. File an issue rather than editing the pathways index directly — the issue process ensures your idea gets proper review.
+4. **File a New Pathway issue.** Go to [File a New Pathway issue](https://github.com/WordPress/contributor-handbook/issues/new?template=2-new-pathway.yml) and fill in the form:
+    - **Function:** the kind of work, matching how guides are grouped: Build, Design, Write, Translate, Test, Organize or Promote.
+    - **Type:** how much the contributor takes on. A *Task* is quick, repeatable work; a *Project* is focused work with a clear finish; a *Team* pathway onboards someone to contribute regularly.
+    - **Team or process this builds on:** the team, handbook page or existing process from step 2.
+    - **Summary** and **Links & Details:** what the contributor will do, plus the links and context you gathered in step 3.
+
+    Confirm that you searched the project board (step 1), then submit. File an issue rather than editing the pathways index directly — the issue process ensures your idea gets proper review.
 
 ## Contribution checklist
 
