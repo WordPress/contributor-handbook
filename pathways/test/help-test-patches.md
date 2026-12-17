@@ -23,7 +23,7 @@ Test patches on WordPress core tickets to validate fixes before release. Test in
 
 - Test report posted on the Trac ticket
 - Environment documented (OS, PHP, WordPress version, browser)
-- Confirmed whether patch fixes the issue and noted any regressions
+- Confirmed whether the patch fixes the issue and noted any regressions
 
 ## What happens next
 

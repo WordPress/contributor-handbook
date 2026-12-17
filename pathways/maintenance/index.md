@@ -1,6 +1,6 @@
 # Maintaining Contribution Pathways
 
-This guide covers the ongoing maintenance tasks for WordPress Contribution Pathways—keeping content current, triaging feedback, and helping new pathways get published.  If you'd like to help maintain this repository and handbook, come say hi in [#core-program](https://wordpress.slack.com/archives/core-program).
+This guide covers the ongoing maintenance tasks for WordPress Contribution Pathways—keeping content current, triaging feedback, and helping new pathways get published. If you'd like to help maintain this repository and handbook, come say hi in [#core-program](https://wordpress.slack.com/archives/core-program).
 
 ## Quick Links
 
@@ -13,7 +13,7 @@ This guide covers the ongoing maintenance tasks for WordPress Contribution Pathw
 - GitHub account with write access to the [WordPress/contributor-handbook](https://github.com/WordPress/contributor-handbook/) repository
 - Familiarity with JSON formatting
 - Access to the project boards above
-- Rarely: wp-admin access (if you don't have it, ping in our slack for help).
+- Rarely: wp-admin access (if you don't have it, ping in our Slack for help).
 
 ## Creating and Reviewing Pathways
 
@@ -67,7 +67,7 @@ Remove issues that have gone stale or are no longer relevant.
 Sometimes a pathway becomes outdated or blocked—for example, if a team is no longer active or the work described no longer exists. Here's what to do:
 1. Remove the pathway from the manifest.
 2. Remove the file from GitHub.
-3. Remove any mentions in a manually-curated index. Commit and merge
+3. Remove any mentions in a manually-curated index. Commit and merge.
 4. Log into wp-admin and delete the handbook page.
 
 Signs a pathway may need retirement:
@@ -81,9 +81,9 @@ Signs a pathway may need retirement:
 | Problem | What to check |
 |---------|---------------|
 | Page didn't appear after 20 min | Ensure the JSON syntax is correct |
-| Duplicate Pages | Fix any validation problems in JSON, delete excess pages through wp-admin, then wait 20 minutes to confirm manifest works correctly the next time |
-| Guide steps no longer work | Please update the guide if possible, or surface the issue in the relevant team's slack |
-| Still stuck | Check in with @velda on slack |
+| Duplicate pages | Fix any validation problems in JSON, delete excess pages through wp-admin, then wait 20 minutes to confirm manifest works correctly the next time |
+| Guide steps no longer work | Please update the guide if possible, or surface the issue in the relevant team's Slack |
+| Still stuck | Check in with @velda on Slack |
 
 ## Questions?
 

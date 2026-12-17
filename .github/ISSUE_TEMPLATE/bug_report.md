@@ -7,9 +7,9 @@ assignees: ''
 
 ---
 
-<!-- Thank you for taking the time to report this issue. Please provide below as much info as you can. It will greatly help in coming up with solution and actually fixing it. -->
+<!-- Thank you for taking the time to report this issue. Please provide below as much info as you can. It will greatly help in coming up with a solution and actually fixing it. -->
 
-## The URL to the page where issue is found 
+## The URL to the page where the issue is found 
 
 ## Description
 <!-- Describe the issue -->

@@ -15,7 +15,7 @@ STEP 1: Ask me to paste:
    to the end of a URL to get it)
 3. Any other notes, drafts, or reference materials
 
-STEP 2: Read everything I've provided and confirm what I understand:
+STEP 2: Read everything I've provided and confirm what you understand:
 - What contribution this pathway covers
 - What function it falls under (Build / Design / Write / Translate / Test / 
   Organize / Promote)
@@ -190,7 +190,7 @@ Stuck? Check the [getting help guide](https://make.wordpress.org/handbook/pathwa
       <span class="dashicons dashicons-megaphone"></span> [Function]
     </div>
     <div class="pathway-details">
-      <p>[Beginner-friendly / Intermediate] [task / project / Team]</p>
+      <p>[Beginner-friendly / Intermediate] [task / project / team]</p>
       <p class="newbies">New here? <a href="https://make.wordpress.org/handbook/pathways/before-you-begin/">Get set up</a> with accounts, community basics, and info on badges. →</p>
     </div>
   </div>

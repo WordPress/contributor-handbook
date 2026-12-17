@@ -287,7 +287,7 @@
         "order": 6
     },
     "pathways-test-help-test-beta-releases": {
-        "title": "Test Beta Relases",
+        "title": "Test Beta Releases",
         "slug": "help-test-beta-releases",
         "markdown_source": "https:\/\/github.com\/WordPress\/contributor-handbook\/blob\/main\/pathways\/test\/help-test-beta-releases.md",
         "parent": "test",
@@ -357,7 +357,7 @@
         "order": 5
     },
     "pathways-organize-triage-gutenberg-project": {
-        "title": "Triage Gutenberg issues",
+        "title": "Triage Gutenberg Issues",
         "slug": "triage-gutenberg-project",
         "markdown_source": "https:\/\/github.com\/WordPress\/contributor-handbook\/blob\/main\/pathways\/organize\/triage-gutenberg-project.md",
         "parent": "organize",

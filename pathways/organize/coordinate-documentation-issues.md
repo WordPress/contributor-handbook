@@ -12,7 +12,7 @@ Take on the GitHub Issues Coordinator role for the WordPress Documentation team.
 
 2. **Assign contributors to issues.** When someone comments on an issue expressing interest, assign them. They must have commented on the issue for GitHub to allow assignment.
 
-3. **Welcome assigned contributors.** Comment with the name of the project rep for that documentation area, a link to any relevant onboarding docs, and when the next Docs team meeting is where they can ask for help.
+3. **Welcome assigned contributors.** Comment with the name of the project rep for that documentation area, a link to any relevant onboarding docs, and when the next Docs team meeting is, where they can ask for help.
 
 4. **Manage project board columns.** Move issues to the appropriate column (To do, In progress, Review, Done) as work progresses. If an issue has been assigned but untouched for a month, reassign it or move it back to unassigned.
 
