@@ -35,6 +35,14 @@ body:
     validations:
       required: true
 
+  - type: input
+    id: team
+    attributes:
+      label: Team or process this builds on
+      description: "The team, handbook page or existing process this pathway is based on. Ideas that would need new ongoing maintenance need team support first."
+    validations:
+      required: true
+
   - type: textarea
     id: summary
     attributes:
@@ -48,3 +56,11 @@ body:
     attributes:
       label: Links & Details
       description: "Include any links, Slack channels, or notes that should end up in the guide. See [TEMPLATE.md](https://github.com/WordPress/contributor-handbook/blob/main/pathways/TEMPLATE.md) for what a finished guide looks like."
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the [Pathways project board](https://github.com/orgs/WordPress/projects/282) and this idea isn't there yet.
+          required: true
