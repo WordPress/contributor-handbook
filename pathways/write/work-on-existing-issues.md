@@ -9,7 +9,9 @@ You'll review documentation issues for accuracy and relevance, then either revie
 
 1. **Set up your testing environment.** Open [WordPress Playground](https://playground.wordpress.net/) for testing changes.
 
-2. **Pick an issue to review** from these [ready-for-review issues](https://github.com/WordPress/Documentation-Issue-Tracker/issues?q=state%3Aopen%20label%3A%22%5BStatus%5D%20Review%22%20AND%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22%5BStatus%5D%20Review%22%20label%3A%22WP%20Credits%22). Comment `/assign` to claim it as a reviewer. Multiple reviewers per issue are welcome.
+2. **Pick an issue** and comment `/assign` to claim it. You have two options:
+   - **Review a fix:** Choose from these [ready-for-review issues](https://github.com/WordPress/Documentation-Issue-Tracker/issues?q=state%3Aopen%20label%3A%22%5BStatus%5D%20Review%22%20AND%20label%3A%22good%20first%20issue%22%20OR%20label%3A%22%5BStatus%5D%20Review%22%20label%3A%22WP%20Credits%22). Multiple reviewers per issue are welcome.
+   - **Write a fix:** Choose from these [unassigned issues that still need a fix](https://github.com/WordPress/Documentation-Issue-Tracker/issues?q=is%3Aissue%20state%3Aopen%20no%3Aassignee%20label%3A%22user%20documentation%20%28HelpHub%29%22%20-label%3A%22%5BStatus%5D%20Review%22%20-label%3A%22%5BStatus%5D%20In%20progress%22).
 
 3. **Understand the problem.** Read the issue description, visit the live documentation page, and confirm the reported problem still exists.
 
@@ -17,7 +19,7 @@ You'll review documentation issues for accuracy and relevance, then either revie
    - **If there's a proposed fix:** Review it for accuracy, grammar, style, tone, links, screenshots, and accessibility against the standards in the [Documentation Team Handbook](https://make.wordpress.org/docs/handbook/documentation-team-handbook/). Check the pages linked in [Further Reading](https://make.wordpress.org/handbook/pathways/write/work-on-existing-issues/#help) below.
    - **If there's no fix yet AND the issue is valid:** Write a proposed fix following the [Documentation Team Handbook](https://make.wordpress.org/docs/handbook/documentation-team-handbook/) standards. Include the corrected text in your comment using markdown formatting.
 
-5. **Leave a summary comment** with what you checked, any problems found, and specific suggestions (or your proposed fix if you wrote one). Mention a team member (@zzap or @atachibana) when ready for a final check.
+5. **Leave a summary comment** with what you checked, any problems found, and specific suggestions (or your proposed fix if you wrote one). Mention a team member (@zzap or @atachibana) when ready for a final check. If you wrote the fix, include `/review` in your comment to move the issue to review.
 
 ## Contribution checklist
 
